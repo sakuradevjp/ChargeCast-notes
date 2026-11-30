@@ -59,7 +59,7 @@
       "price": "14.99",
       "priceCurrency": "USD",
       "category": "Lifetime license",
-      "url": "https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172"
+      "url": "https://apps.microsoft.com/detail/9N87X47V634V"
     }
   ],
   "publisher": {
@@ -177,13 +177,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
   </div>
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Baixar na Microsoft Store</a>
   <span class="trial-note">7 dias de teste grátis incluídos</span>
-  <p style="margin:.75rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    ou <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">baixar o .exe diretamente</a>
-    (não assinado, consulte as <a href="#install-direct">notas de instalação</a>)
-  </p>
-  <p style="margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    ou <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">compre uma licença Lifetime diretamente ($14.99)</a>
-  </p>
 </header>
 
 <h2>Alguma dessas situações soa familiar?</h2>
@@ -270,13 +263,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 </div>
 <p style="text-align:center;color:var(--fg-soft)">Os preços são exibidos em USD como referência. A Microsoft Store converte para sua moeda local no checkout. Todas as cobranças e cancelamentos passam pela sua conta Microsoft.</p>
 <p style="text-align:center"><a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Começar o teste de 7 dias</a></p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  ou <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">baixar o .exe diretamente</a>
-  (não assinado, consulte as <a href="#install-direct">notas de instalação</a>)
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  ou <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">compre uma licença Lifetime diretamente ($14.99)</a>
-</p>
 
 <h2>Para quem é</h2>
 <div class="fit">
@@ -319,7 +305,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <h2>Changelog</h2>
 <div class="changelog">
 <ul>
-  <li><code>v1.7.2</code> Compra direta via Lemon Squeezy ($14.99 Lifetime, sem conta Microsoft). O painel de chave de licença leva direto ao checkout.</li>
   <li><code>v1.7.1</code> Correção do controle de ganho 101–200%</li>
   <li><code>v1.7.0</code> Plano Lifetime, ganho 0–200% nos controles Output/Mic, correção de volume do dispositivo Android 16, download .exe direto</li>
   <li><code>v1.6.1</code> Release de estabilidade</li>
@@ -339,26 +324,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <p style="text-align:center">
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Baixar ChargeCast na Microsoft Store</a>
 </p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  ou <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">baixar o .exe diretamente</a>
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  ou <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">compre uma licença Lifetime diretamente ($14.99)</a>
-</p>
-
-<h2 id="install-direct">Instalação direta do .exe</h2>
-<p>O download direto é o mesmo ChargeCast disponível na Microsoft Store, empacotado como instalador Inno Setup autônomo em vez de MSIX. Instala em <code>%LOCALAPPDATA%\Programs\ChargeCast</code> por usuário (sem solicitar permissões de administrador).</p>
-<p>O instalador <strong>não está assinado</strong>, então o Windows SmartScreen exibe um aviso na primeira execução:</p>
-<ol>
-  <li>Na caixa de diálogo azul <em>«O Windows protegeu seu computador»</em>, clique em <strong>«Mais informações»</strong></li>
-  <li>Clique em <strong>«Executar assim mesmo»</strong></li>
-</ol>
-<p>
-  Para confirmar que o instalador corresponde à versão oficial, verifique o hash SHA256 listado na
-  <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">página Releases</a>:
-</p>
-<pre><code>Get-FileHash -Algorithm SHA256 .\ChargeCast-1.7.1-Setup.exe</code></pre>
-<p style="color:var(--fg-soft);font-size:.95rem">Os recursos Pro (1080p / 1440p, 60fps, mixer de áudio de 3 canais com microfone) são desbloqueados por uma licença ativa da Microsoft Store ou uma licença Lifetime da Lemon Squeezy.</p>
 
 <p style="text-align:center;color:var(--fg-soft);font-size:.95rem;margin:1.5rem 0"><a href="../blog/">Ler o blog →</a></p>
 

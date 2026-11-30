@@ -59,7 +59,7 @@
       "price": "14.99",
       "priceCurrency": "USD",
       "category": "Lifetime license",
-      "url": "https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172"
+      "url": "https://apps.microsoft.com/detail/9N87X47V634V"
     }
   ],
   "publisher": {
@@ -177,13 +177,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
   </div>
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Dapatkan di Microsoft Store</a>
   <span class="trial-note">Termasuk uji coba gratis 7 hari</span>
-  <p style="margin:.75rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    atau <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">unduh .exe secara langsung</a>
-    (tanpa tanda tangan, lihat <a href="#install-direct">catatan instalasi</a>)
-  </p>
-  <p style="margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    atau <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">beli lisensi Lifetime langsung ($14.99)</a>
-  </p>
 </header>
 
 <h2>Kedengarannya familiar?</h2>
@@ -270,13 +263,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 </div>
 <p style="text-align:center;color:var(--fg-soft)">Harga ditampilkan dalam USD sebagai referensi. Microsoft Store mengonversi ke mata uang lokal Anda saat pembayaran. Semua pembayaran dan pembatalan dilakukan melalui akun Microsoft Anda.</p>
 <p style="text-align:center"><a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Mulai uji coba 7 hari</a></p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  atau <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">unduh .exe secara langsung</a>
-  (tanpa tanda tangan, lihat <a href="#install-direct">catatan instalasi</a>)
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  atau <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">beli lisensi Lifetime langsung ($14.99)</a>
-</p>
 
 <h2>Cocok untuk siapa</h2>
 <div class="fit">
@@ -319,7 +305,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <h2>Changelog</h2>
 <div class="changelog">
 <ul>
-  <li><code>v1.7.2</code> Pembelian langsung melalui Lemon Squeezy ($14.99 Lifetime, tanpa akun Microsoft). Panel kunci lisensi menuju langsung ke checkout.</li>
   <li><code>v1.7.1</code> Perbaikan slider gain 101–200%</li>
   <li><code>v1.7.0</code> Paket Lifetime, gain 0–200% pada slider Output/Mic, perbaikan volume perangkat Android 16, unduh .exe langsung</li>
   <li><code>v1.6.1</code> Rilis stabilitas</li>
@@ -339,26 +324,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <p style="text-align:center">
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Dapatkan ChargeCast di Microsoft Store</a>
 </p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  atau <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">unduh .exe secara langsung</a>
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  atau <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">beli lisensi Lifetime langsung ($14.99)</a>
-</p>
-
-<h2 id="install-direct">Instalasi .exe langsung</h2>
-<p>Unduhan langsung adalah ChargeCast yang sama dengan dari Microsoft Store, dikemas sebagai installer Inno Setup mandiri alih-alih MSIX. Diinstal ke <code>%LOCALAPPDATA%\Programs\ChargeCast</code> per-pengguna (tanpa prompt admin).</p>
-<p>Installer ini <strong>tidak ditandatangani</strong>, sehingga Windows SmartScreen memperingatkan saat pertama kali dijalankan:</p>
-<ol>
-  <li>Pada dialog biru <em>«Windows melindungi PC Anda»</em>, klik <strong>«Info lainnya»</strong></li>
-  <li>Klik <strong>«Tetap jalankan»</strong></li>
-</ol>
-<p>
-  Untuk memastikan installer cocok dengan rilis resmi, periksa hash SHA256 yang tercantum di
-  <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">halaman Releases</a>:
-</p>
-<pre><code>Get-FileHash -Algorithm SHA256 .\ChargeCast-1.7.1-Setup.exe</code></pre>
-<p style="color:var(--fg-soft);font-size:.95rem">Fitur Pro (1080p / 1440p, 60fps, mixer audio 3 saluran dengan mikrofon) dibuka dengan lisensi Microsoft Store aktif atau lisensi Lifetime Lemon Squeezy.</p>
 
 <p style="text-align:center;color:var(--fg-soft);font-size:.95rem;margin:1.5rem 0"><a href="../blog/">Baca blog →</a></p>
 

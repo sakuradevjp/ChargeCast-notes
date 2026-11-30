@@ -59,7 +59,7 @@
       "price": "14.99",
       "priceCurrency": "USD",
       "category": "Lifetime license",
-      "url": "https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172"
+      "url": "https://apps.microsoft.com/detail/9N87X47V634V"
     }
   ],
   "publisher": {
@@ -177,13 +177,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
   </div>
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Microsoft Store で入手</a>
   <span class="trial-note">7日間の無料トライアルつき</span>
-  <p style="margin:.75rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    または<a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">.exe を直接ダウンロード</a>
-    （未署名、<a href="#install-direct">インストール手順</a>を参照）
-  </p>
-  <p style="margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    または<a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">Lifetime ライセンスを直販で購入（$14.99）</a>
-  </p>
 </header>
 
 <h2>こんなことで詰まっていませんか</h2>
@@ -270,13 +263,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 </div>
 <p style="text-align:center;color:var(--fg-soft)">価格は目安として USD で表示しています。購入時に Microsoft Store が各地域の通貨へ自動換算します。お支払いと解約は Microsoft アカウントを通じて行われます。</p>
 <p style="text-align:center"><a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ 7日間トライアルをはじめる</a></p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  または<a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">.exe を直接ダウンロード</a>
-  （未署名、<a href="#install-direct">インストール手順</a>を参照）
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  または<a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">Lifetime ライセンスを直販で購入（$14.99）</a>
-</p>
 
 <h2>こういう人に向いています</h2>
 <div class="fit">
@@ -319,7 +305,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <h2>変更履歴</h2>
 <div class="changelog">
 <ul>
-  <li><code>v1.7.2</code> Lemon Squeezy 経由の直販チャネルを追加（買い切り $14.99、Microsoft アカウント不要）。ライセンスキーパネルから直接購入画面に飛べます。</li>
   <li><code>v1.7.1</code> 音圧スライダー 101〜200% が無効だった不具合修正</li>
   <li><code>v1.7.0</code> 買い切り（Lifetime）プラン追加、Output/Mic スライダーに 0〜200% ゲイン、Android 16 端末音量制御の互換性修正、直接ダウンロード版（.exe）公開</li>
   <li><code>v1.6.1</code> 安定化リリース</li>
@@ -339,26 +324,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <p style="text-align:center">
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Microsoft Store で ChargeCast を入手</a>
 </p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  または<a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">.exe を直接ダウンロード</a>
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  または<a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">Lifetime ライセンスを直販で購入（$14.99）</a>
-</p>
-
-<h2 id="install-direct">.exe を直接インストール</h2>
-<p>直接ダウンロード版は Microsoft Store 版と同じ ChargeCast で、MSIX ではなく Inno Setup の単独インストーラとしてパッケージ化したものです。<code>%LOCALAPPDATA%\Programs\ChargeCast</code> にユーザー単位でインストールされ、管理者権限のダイアログは出ません。</p>
-<p>このインストーラは<strong>未署名</strong>のため、初回起動時に Windows SmartScreen の警告が表示されます:</p>
-<ol>
-  <li>青い<em>「Windows によって PC が保護されました」</em>ダイアログで <strong>「詳細情報」</strong> をクリック</li>
-  <li><strong>「実行」</strong> をクリック</li>
-</ol>
-<p>
-  ダウンロードしたファイルが公式リリースと一致するか確認するには、
-  <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">Releases ページ</a> に記載の SHA256 ハッシュ値をチェックしてください:
-</p>
-<pre><code>Get-FileHash -Algorithm SHA256 .\ChargeCast-1.7.1-Setup.exe</code></pre>
-<p style="color:var(--fg-soft);font-size:.95rem">Pro 機能（1080p / 1440p、60fps、マイク付き 3 チャンネル オーディオミキサー）は有効な Microsoft Store ライセンスまたは Lemon Squeezy の Lifetime ライセンスで解禁されます。</p>
 
 <p style="text-align:center;color:var(--fg-soft);font-size:.95rem;margin:1.5rem 0"><a href="../ja/blog/">ブログを読む →</a></p>
 

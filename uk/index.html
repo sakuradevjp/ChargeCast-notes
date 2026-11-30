@@ -59,7 +59,7 @@
       "price": "14.99",
       "priceCurrency": "USD",
       "category": "Lifetime license",
-      "url": "https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172"
+      "url": "https://apps.microsoft.com/detail/9N87X47V634V"
     }
   ],
   "publisher": {
@@ -177,13 +177,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
   </div>
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Завантажити в Microsoft Store</a>
   <span class="trial-note">7-денний безкоштовний тріал у комплекті</span>
-  <p style="margin:.75rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    або <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">завантажте .exe напряму</a>
-    (без підпису, див. <a href="#install-direct">інструкції зі встановлення</a>)
-  </p>
-  <p style="margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    або <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">купити ліцензію Lifetime напряму ($14.99)</a>
-  </p>
 </header>
 
 <h2>Щось із цього знайоме?</h2>
@@ -270,13 +263,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 </div>
 <p style="text-align:center;color:var(--fg-soft)">Ціни показані в USD для довідки. Під час купівлі Microsoft Store конвертує у вашу локальну валюту. Усі платежі та скасування проходять через ваш обліковий запис Microsoft.</p>
 <p style="text-align:center"><a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Запустити 7-денний тріал</a></p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  або <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">завантажте .exe напряму</a>
-  (без підпису, див. <a href="#install-direct">інструкції зі встановлення</a>)
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  або <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">купити ліцензію Lifetime напряму ($14.99)</a>
-</p>
 
 <h2>Для кого це</h2>
 <div class="fit">
@@ -319,7 +305,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <h2>Історія змін</h2>
 <div class="changelog">
 <ul>
-  <li><code>v1.7.2</code> Пряма покупка через Lemon Squeezy ($14.99 Lifetime, без облікового запису Microsoft). Панель ліцензійного ключа веде прямо до оплати.</li>
   <li><code>v1.7.1</code> Виправлення повзунка підсилення 101–200%</li>
   <li><code>v1.7.0</code> Тариф Lifetime, підсилення 0–200% на повзунках Output/Mic, сумісність гучності пристрою з Android 16, пряме завантаження .exe</li>
   <li><code>v1.6.1</code> Реліз стабільності</li>
@@ -339,26 +324,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <p style="text-align:center">
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Завантажити ChargeCast у Microsoft Store</a>
 </p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  або <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">завантажте .exe напряму</a>
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  або <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">купити ліцензію Lifetime напряму ($14.99)</a>
-</p>
-
-<h2 id="install-direct">Пряме встановлення .exe</h2>
-<p>Пряме завантаження — це той самий ChargeCast, що й у Microsoft Store, упакований як окремий інсталятор Inno Setup замість MSIX. Встановлюється у <code>%LOCALAPPDATA%\Programs\ChargeCast</code> для користувача (без запиту прав адміністратора).</p>
-<p>Інсталятор <strong>без підпису</strong>, тому Windows SmartScreen попереджає під час першого запуску:</p>
-<ol>
-  <li>У синьому діалозі <em>«Система Windows захистила ваш комп'ютер»</em> натисніть <strong>«Докладніше»</strong></li>
-  <li>Натисніть <strong>«Усе одно виконати»</strong></li>
-</ol>
-<p>
-  Щоб переконатися, що інсталятор відповідає офіційному випуску, перевірте хеш SHA256, зазначений на
-  <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">сторінці Releases</a>:
-</p>
-<pre><code>Get-FileHash -Algorithm SHA256 .\ChargeCast-1.7.1-Setup.exe</code></pre>
-<p style="color:var(--fg-soft);font-size:.95rem">Функції Pro (1080p / 1440p, 60 кадрів/с, 3-канальний аудіомікшер з мікрофоном) активуються чинною ліцензією Microsoft Store або Lifetime-ліцензією Lemon Squeezy.</p>
 
 <p style="text-align:center;color:var(--fg-soft);font-size:.95rem;margin:1.5rem 0"><a href="../blog/">Читати блог →</a></p>
 

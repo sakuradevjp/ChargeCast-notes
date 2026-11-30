@@ -59,7 +59,7 @@
       "price": "14.99",
       "priceCurrency": "USD",
       "category": "Lifetime license",
-      "url": "https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172"
+      "url": "https://apps.microsoft.com/detail/9N87X47V634V"
     }
   ],
   "publisher": {
@@ -177,13 +177,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
   </div>
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Hämta på Microsoft Store</a>
   <span class="trial-note">7 dagars gratis provperiod ingår</span>
-  <p style="margin:.75rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    eller <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">ladda ner .exe direkt</a>
-    (osignerad, se <a href="#install-direct">installationsanvisningar</a>)
-  </p>
-  <p style="margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-    eller <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">köp en Lifetime-licens direkt ($14.99)</a>
-  </p>
 </header>
 
 <h2>Känner du igen något av det här?</h2>
@@ -270,13 +263,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 </div>
 <p style="text-align:center;color:var(--fg-soft)">Priser visas i USD som referens. Microsoft Store räknar om till din lokala valuta vid köp. All fakturering och uppsägning sker via ditt Microsoft-konto.</p>
 <p style="text-align:center"><a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Starta 7-dagars provperiod</a></p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  eller <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">ladda ner .exe direkt</a>
-  (osignerad, se <a href="#install-direct">installationsanvisningar</a>)
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  eller <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">köp en Lifetime-licens direkt ($14.99)</a>
-</p>
 
 <h2>Vem är den för</h2>
 <div class="fit">
@@ -319,7 +305,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <h2>Ändringslogg</h2>
 <div class="changelog">
 <ul>
-  <li><code>v1.7.2</code> Direktköp via Lemon Squeezy ($14.99 Lifetime, inget Microsoft-konto behövs). Licensnyckelpanelen länkar direkt till kassan.</li>
   <li><code>v1.7.1</code> Hotfix för ljudförstärkningsreglage 101–200%</li>
   <li><code>v1.7.0</code> Lifetime-plan, 0–200% ljudförstärkning på Output/Mic-reglage, Android 16-volymkompatibilitet, direkt .exe-nedladdning</li>
   <li><code>v1.6.1</code> Stabilitetsrelease</li>
@@ -339,26 +324,6 @@ footer{text-align:center;color:var(--fg-soft);font-size:.9rem;margin-top:3rem;pa
 <p style="text-align:center">
   <a class="cta" href="https://apps.microsoft.com/detail/9N87X47V634V">▶ Hämta ChargeCast på Microsoft Store</a>
 </p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  eller <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">ladda ner .exe direkt</a>
-</p>
-<p style="text-align:center;margin:.5rem 0 0;font-size:.95rem;color:var(--fg-soft)">
-  eller <a href="https://sakuradevjp.lemonsqueezy.com/checkout/buy/5b83c2c5-dfbc-450e-8fd6-eeae0cbbc172">köp en Lifetime-licens direkt ($14.99)</a>
-</p>
-
-<h2 id="install-direct">Direkt .exe-installation</h2>
-<p>Den direkta nedladdningen är samma ChargeCast som finns i Microsoft Store, paketerad som ett fristående Inno Setup-installationsprogram istället för MSIX. Installeras i <code>%LOCALAPPDATA%\Programs\ChargeCast</code> per användare (ingen administratörsfråga).</p>
-<p>Installationsprogrammet är <strong>osignerat</strong>, så Windows SmartScreen varnar första gången du kör det:</p>
-<ol>
-  <li>I den blå dialogrutan <em>«Windows skyddade din dator»</em>, klicka på <strong>«Mer information»</strong></li>
-  <li>Klicka på <strong>«Kör ändå»</strong></li>
-</ol>
-<p>
-  För att bekräfta att installationsprogrammet stämmer med den officiella versionen, kontrollera SHA256-hashen på
-  <a href="https://github.com/sakuradevjp/ChargeCast-releases/releases/latest">Releases-sidan</a>:
-</p>
-<pre><code>Get-FileHash -Algorithm SHA256 .\ChargeCast-1.7.1-Setup.exe</code></pre>
-<p style="color:var(--fg-soft);font-size:.95rem">Pro-funktioner (1080p / 1440p, 60fps, 3-kanals ljudmixer med mikrofon) låses upp av en aktiv Microsoft Store-licens eller en Lemon Squeezy Lifetime-licens.</p>
 
 <p style="text-align:center;color:var(--fg-soft);font-size:.95rem;margin:1.5rem 0"><a href="../blog/">Läs bloggen →</a></p>
 

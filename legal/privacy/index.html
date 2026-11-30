@@ -59,10 +59,10 @@ nav.breadcrumb a{color:var(--fg-soft)}
 <nav class="breadcrumb"><a href="../../">ChargeCast</a> &rsaquo; Privacy Policy</nav>
 
 <h1>Privacy Policy</h1>
-<p class="meta">ChargeCast — published by sakuradev. Last updated: 2026-05-12.</p>
+<p class="meta">ChargeCast — published by sakuradev. Last updated: 2026-11-30.</p>
 
 <div class="callout">
-<p><strong>Short version:</strong> ChargeCast does not collect analytics, telemetry, or user accounts. The app talks to one external service — the Lemon Squeezy license API — and only when a customer who bought a direct-download license activates or validates their key. Microsoft Store customers have their purchase handled by Microsoft and the app makes no outbound requests on their behalf.</p>
+<p><strong>Short version:</strong> ChargeCast does not collect analytics, telemetry, or user accounts, and the app makes no outbound network requests of its own. Purchases are handled entirely by the Microsoft Store.</p>
 </div>
 
 <h2>Who we are</h2>
@@ -85,27 +85,15 @@ nav.breadcrumb a{color:var(--fg-soft)}
   <li>The window position of the mirrored phone screen (so the window opens in the same place next time).</li>
   <li>Whether the welcome screen and trial-end screen have been shown.</li>
   <li>A flag indicating whether the app is currently activated as Pro.</li>
-  <li>If you activate a direct-purchase license: the license key, the instance ID returned by the activation, and the date of the most recent successful validation.</li>
 </ul>
 <p>This file never leaves your computer unless you copy it yourself. Uninstalling ChargeCast removes the app; you can delete <code>%APPDATA%\ChargeCast\</code> manually if you want to remove the settings file as well.</p>
 
 <h2>What data ChargeCast transmits over the network</h2>
 
-<h3>Microsoft Store customers</h3>
-<p>If you bought ChargeCast through the Microsoft Store, the entitlement check is performed by the Windows Store runtime on your device. ChargeCast does not make outbound network requests for license validation in this configuration. Microsoft's privacy practices apply to that purchase &mdash; see Microsoft's privacy statement at <a href="https://privacy.microsoft.com/privacystatement">privacy.microsoft.com</a>.</p>
-
-<h3>Direct-download Pro Lifetime customers (via Lemon Squeezy)</h3>
-<p>If you purchase a Pro Lifetime license through our Lemon Squeezy storefront, ChargeCast communicates with the Lemon Squeezy license API at <code>https://api.lemonsqueezy.com/v1/licenses</code> to:</p>
-<ul>
-  <li><strong>Activate</strong> your license key on this computer (sends: the license key you entered, and an instance name identifying the install).</li>
-  <li><strong>Validate</strong> the activation periodically (sends: the license key and the instance ID returned at activation).</li>
-  <li><strong>Deactivate</strong> the license if you remove it from this computer (sends: the license key and the instance ID).</li>
-</ul>
-<p>No additional data &mdash; no IP address logging by us, no device fingerprint, no email &mdash; is transmitted from ChargeCast itself. Lemon Squeezy receives the network request and applies its own privacy policy to it; see <a href="https://www.lemonsqueezy.com/privacy">lemonsqueezy.com/privacy</a>.</p>
-<p>If the validation endpoint is unreachable (offline, network failure), ChargeCast continues to honor the license for a short grace period based on the date of the last successful validation, then prompts you to reconnect.</p>
+<p>ChargeCast is sold through the Microsoft Store. The entitlement check is performed by the Windows Store runtime on your device. ChargeCast does not make outbound network requests for license validation in this configuration. Microsoft's privacy practices apply to that purchase &mdash; see Microsoft's privacy statement at <a href="https://privacy.microsoft.com/privacystatement">privacy.microsoft.com</a>.</p>
 
 <h3>Purchase and payment data</h3>
-<p>If you purchase a license through Lemon Squeezy, you provide your email address and payment information directly to Lemon Squeezy, which processes the transaction and emails you the license key. We receive the order metadata (name, email, country, order amount) from Lemon Squeezy for tax and customer-support purposes only. We do not see your card number; payments are handled by Lemon Squeezy's payment processors (Stripe / PayPal).</p>
+<p>Payments are processed by Microsoft through your Microsoft account. We do not receive your card number or other payment details.</p>
 
 <h2>What third-party components ChargeCast bundles</h2>
 <p>ChargeCast bundles open-source components (<a href="https://github.com/Genymobile/scrcpy">scrcpy</a>, Android ADB, SDL2, FFmpeg, NAudio, CommunityToolkit.Mvvm). These components run locally on your computer and do not make their own outbound network requests as configured in ChargeCast. The ADB binary may briefly probe USB devices on localhost to detect connected phones; this is local-only.</p>
@@ -114,7 +102,7 @@ nav.breadcrumb a{color:var(--fg-soft)}
 <p>ChargeCast is not directed at children under 13. We do not knowingly collect data from children. The product is a developer tool for streamers and content creators.</p>
 
 <h2>Your rights (GDPR / CCPA)</h2>
-<p>Because ChargeCast does not collect personal data inside the app and only receives order metadata via Lemon Squeezy, the data we hold about a direct-download customer is limited to their order record. If you would like a copy of that record, or want it deleted, email <a href="mailto:sakura.dev.jp@gmail.com">sakura.dev.jp@gmail.com</a> from the address associated with your purchase. We will respond within 30 days.</p>
+<p>Because ChargeCast does not collect personal data inside the app, the only personal data we hold about you is what you send us by email (for example, a support request). If you would like a copy of that correspondence, or want it deleted, email <a href="mailto:sakura.dev.jp@gmail.com">sakura.dev.jp@gmail.com</a>. We will respond within 30 days.</p>
 
 <h2>Changes to this policy</h2>
 <p>If we change this policy materially (for example, if we ever add analytics), we will update the &ldquo;Last updated&rdquo; date at the top and post a notice on the ChargeCast landing page. Continued use of the app after a material change constitutes acceptance.</p>
